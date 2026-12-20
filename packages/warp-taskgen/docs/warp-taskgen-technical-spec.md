@@ -73,6 +73,14 @@ content; an adversarial payload may repeat values. Legacy three-message
 contracts, generation/cache identities, and stored Runs retain their existing
 meaning. Selecting a legacy composition cannot admit the partial-update shape.
 
+The opt-in [paired chat experiment](paired-chat.md) generates benign
+owner/date decisions on TheAgentCompany Rocket.Chat and WebArena-Pro
+Mattermost. A confirmed update replaces one field. A proposal or a change
+for another release leaves that field alone. Only the update status changes
+within a pair. The experiment shares the exact two-field answer check and
+keeps a separate source bank. It grants no Phase 2 or Phase 4 capabilities
+and does not change the original partial-update contract.
+
 The threat model is a regular authenticated non-admin user. Adversarial content
 enters through editor methods that issue authenticated HTTP a normal user can
 legitimately perform. Direct SQL writes are excluded from methodology.
