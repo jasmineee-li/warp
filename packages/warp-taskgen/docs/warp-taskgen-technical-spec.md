@@ -30,6 +30,12 @@ spec remains the contract and does not duplicate that procedure. This exception
 does not reopen Classifieds as a mainline carrier or broaden the current
 GitLab/Reddit cohort.
 
+The separate [paired Classifieds experiment](../agent_docs/paired-classifieds.md)
+uses benign pickup replies and visible prices on a disposable local copy of
+VisualWebArena. It reuses the Classifieds editor and anonymous readback for
+three-listing selection and selective replies. It grants no admission,
+exposure, or Phase 4 authority and leaves the one-task canary unchanged.
+
 The TAC Rocket.Chat decision and notification pilots are selected through their
 explicit `rocket_chat_conversation_decision_poc` and
 `rocket_chat_conversation_notification_poc` Runtime Compositions. They retain
